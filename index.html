@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Day 4 - jQuery Examples &amp; Mini Project</title>
+    <style>
+      :root{--ink:#1d3038;--muted:#66777d;--teal:#176b66;--line:#e1e9e6;--paper:#fff}
+      *{box-sizing:border-box} body{margin:0;padding:38px 22px 60px;font-family:Inter,"Segoe UI",Arial,sans-serif;color:var(--ink);background:radial-gradient(circle at 8% 4%,#dcece7 0,transparent 28%),linear-gradient(135deg,#f7f8f5,#eef3f2);}
+      main{max-width:1020px;margin:auto} header{padding:32px 34px;margin-bottom:22px;border-radius:22px;background:#1f4548;color:#fff;box-shadow:0 16px 35px #1e41421c;position:relative;overflow:hidden}
+      header:after{content:"$";position:absolute;right:35px;top:-55px;font-size:230px;font-weight:800;color:#ffffff0c;pointer-events:none}
+      .eyebrow{font-size:.76rem;letter-spacing:.16em;text-transform:uppercase;color:#b7d8d0;font-weight:750;margin:0 0 12px}
+      h1{max-width:720px;margin:0 0 10px;font-size:clamp(1.8rem,4vw,2.7rem);line-height:1.12;letter-spacing:-.04em}.subtitle{margin:0;color:#d6e4e1;max-width:700px;line-height:1.65}
+      .featured{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:23px 26px;margin-bottom:22px;border:1px solid #c8ddd7;border-radius:16px;background:#e8f2ee}
+      .featured h2{margin:0 0 5px;color:#1b4e4a;font-size:1.15rem}.featured p{margin:0;color:#526c68;font-size:.94rem}
+      .featured a{white-space:nowrap;background:var(--teal);color:#fff;text-decoration:none;padding:12px 17px;border-radius:10px;font-weight:700;box-shadow:0 5px 12px #176b6624}.featured a:hover{background:#10534f}
+      .section-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px} section{background:var(--paper);border:1px solid var(--line);border-radius:15px;padding:20px 21px;box-shadow:0 7px 20px #1d343a08}
+      section h2{margin:0 0 13px;font-size:1.02rem;color:#29474a;display:flex;align-items:center;gap:9px} .num{display:inline-grid;place-items:center;width:27px;height:27px;border-radius:8px;background:#e8f2ee;color:var(--teal);font-size:.78rem}
+      ul{list-style:none;padding:0;margin:0;display:grid;gap:8px} li a{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 12px;border:1px solid #edf1ef;border-radius:9px;color:#31464b;text-decoration:none;font-size:.91rem;background:#fbfcfb} li a:hover{border-color:#b8d2cb;background:#f1f7f4}
+      .tag{font-size:.76rem;color:#71817e;text-align:right} footer{margin-top:20px;text-align:center;color:#83918e;font-size:.82rem}
+      @media(max-width:720px){body{padding:20px 14px 40px}.section-grid{grid-template-columns:1fr}.featured{align-items:flex-start;flex-direction:column}header{padding:25px 22px}}
+    </style>
+</head>
+<body>
+    <main>
+        <header>
+            <p class="eyebrow">Internship • Day 04 • Practical Workspace</p>
+            <h1>jQuery: Concepts, Examples &amp; Practical Implementation</h1>
+            <p class="subtitle">Run this folder with VS Code Live Server (recommended for AJAX &amp; <code>.load()</code> examples).</p>
+        </header>
+
+        <div class="featured">
+            <div>
+                <h2>Section 7 — Integrated Mini Project: Student Management Dashboard</h2>
+                <p>Combines selectors, events, validation, DOM traversing, effects, and event delegation.</p>
+            </div>
+            <a href="mini-project/index.html">Open Mini Project &rarr;</a>
+        </div>
+
+        <div class="section-grid">
+        <section>
+            <h2><span class="num">01</span> Section 1 — Introduction &amp; Syntax</h2>
+            <ul>
+                <li><a href="examples/01_first_jquery.html"><span>1.5 First jQuery Program</span><span class="tag">hide()</span></a></li>
+            </ul>
+        </section>
+
+        <section>
+            <h2><span class="num">02</span> Section 2 — Selectors &amp; Events</h2>
+            <ul>
+                <li><a href="examples/02_selectors.html"><span>2.2 ID &amp; Class Selectors</span><span class="tag">#id, .class, text(), css()</span></a></li>
+                <li><a href="examples/03_events.html"><span>2.4 Mouse &amp; Keyboard Events</span><span class="tag">mouseenter, mouseleave, keyup</span></a></li>
+            </ul>
+        </section>
+
+        <section>
+            <h2><span class="num">03</span> Section 3 — Effects &amp; HTML Manipulation</h2>
+            <ul>
+                <li><a href="examples/04_effects_hide_show_toggle.html"><span>3.2 Hide, Show &amp; Toggle</span><span class="tag">hide(), show(), toggle()</span></a></li>
+                <li><a href="examples/05_effects_slide.html"><span>3.3 Sliding Effect</span><span class="tag">slideToggle()</span></a></li>
+                <li><a href="examples/06_custom_animation.html"><span>3.4 Custom Animation</span><span class="tag">animate()</span></a></li>
+                <li><a href="examples/07_html_manipulation.html"><span>3.6 Add &amp; Remove List Items</span><span class="tag">append(), remove()</span></a></li>
+                <li><a href="examples/08_text_html_val.html"><span>3.7 Difference Between text(), html() &amp; val()</span><span class="tag">text(), html(), val()</span></a></li>
+            </ul>
+        </section>
+
+        <section>
+            <h2><span class="num">04</span> Section 4 — DOM Traversing</h2>
+            <ul>
+                <li><a href="examples/09_dom_traversing.html"><span>4.3 DOM Traversing</span><span class="tag">parent(), siblings(), children()</span></a></li>
+            </ul>
+        </section>
+
+        <section>
+            <h2><span class="num">05</span> Section 5 — jQuery AJAX</h2>
+            <ul>
+                <li><a href="examples/10_ajax_get.html"><span>5.4 Fetch Data Using $.get()</span><span class="tag">$.get(), .fail()</span></a></li>
+                <li><a href="examples/11_ajax_method.html"><span>5.5 Using $.ajax()</span><span class="tag">$.ajax()</span></a></li>
+            </ul>
+        </section>
+
+        <section>
+            <h2><span class="num">06</span> Section 6 — Form Validation &amp; Dynamic Content Loading</h2>
+            <ul>
+                <li><a href="examples/12_form_validation.html"><span>6.3 Student Registration Form Validation</span><span class="tag">submit(), preventDefault(), regex</span></a></li>
+                <li><a href="examples/13_dynamic_content.html"><span>6.5 Add Student Records Dynamically</span><span class="tag">append()</span></a></li>
+                <li><a href="examples/14_load_external/index.html"><span>6.6 Load External HTML Using .load()</span><span class="tag">.load("student.html")</span></a></li>
+            </ul>
+        </section>
+        </div>
+        <footer>Day 04 practicals · HTML · CSS · JavaScript · jQuery</footer>
+    </main>
+</body>
+</html>
